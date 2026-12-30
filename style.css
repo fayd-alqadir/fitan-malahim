@@ -1,0 +1,49 @@
+:root{--paper:#faf7f0;--ink:#1d1b18;--muted:#6b645a;--line:#e2dbcd;--accent:#0f5c46;--accent2:#8a4b1f;--card:#fffdf8}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Naskh Arabic","Amiri","Segoe UI","Tahoma",system-ui,sans-serif;line-height:1.9;font-size:17px}
+header{position:sticky;top:0;z-index:20;background:rgba(250,247,240,.97);border-bottom:1px solid var(--line)}
+.hwrap{max-width:880px;margin:0 auto;padding:10px 14px}
+h1{font-size:1.08rem;margin:0 0 2px}a{color:var(--accent)}
+.sub{color:var(--muted);font-size:.8rem;margin:0}
+.topnav{display:flex;gap:10px;margin-top:8px;font-size:.85rem;flex-wrap:wrap}
+main{max-width:880px;margin:0 auto;padding:14px 14px 60px}
+.search{width:100%;font:inherit;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:#fff;margin:8px 0 4px}
+.count{color:var(--muted);font-size:.8rem;margin:4px 2px 12px}
+.intro{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 12px;font-size:.88rem}
+.stagehead{display:flex;gap:10px;align-items:flex-start;margin:8px 0 14px}
+.stagehead .num{flex:0 0 32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+.stagehead h2{font-size:1.02rem;margin:0}.stagehead p{margin:2px 0 0;color:var(--muted);font-size:.8rem}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 12px}
+.grp h3{font-size:.95rem;margin:0 0 6px;color:var(--accent2)}
+.gmeta{font-size:.78rem;color:var(--muted);margin:0 0 10px}.gmeta .bk{font-weight:700;color:var(--ink)}.gmeta .hk{display:block;margin-top:3px}
+ol.nas{margin:0;padding:0;list-style:none}
+li.ne{border-top:1px dashed var(--line);padding:10px 0 8px}li.ne:first-child{border-top:0}
+li.ne .t{font-size:.98rem;line-height:2}li.ne .et{font-size:.82rem;color:var(--accent2);margin-bottom:3px}
+li.ne .ref{font-size:.74rem;color:var(--muted);margin-top:4px}
+.entry{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin:0 0 12px}
+.entry h3{font-size:.96rem;margin:0 0 8px;color:var(--accent2)}
+.matn{font-size:1rem;line-height:2;background:#fbf8f1;border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin:0 0 10px}
+.meta{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:.82rem}
+.meta dt{color:var(--muted)}.meta dd{margin:0}.ed{color:var(--muted);font-size:.76rem}
+.tag{display:inline-block;font-size:.7rem;border-radius:999px;padding:1px 8px;margin-inline-end:4px;border:1px solid}
+.tag.t1{color:#0f5c46;border-color:#0f5c46;background:#eaf4ef}
+.tag.t2{color:#8a4b1f;border-color:#8a4b1f;background:#f8efe6}
+.tag.tp{color:#6b3fa0;border-color:#6b3fa0;background:#f1ebf8}
+.tag.te{color:#0b4f6c;border-color:#0b4f6c;background:#e8f2f7}
+.tag.ok{color:#0f5c46;border-color:#0f5c46;background:#eaf4ef}
+.tag.no{color:#8a8378;border-color:#c9c1b2;background:#f3efe6}
+.flag{font-size:.78rem;color:var(--muted);background:#f5f1e6;border-radius:8px;padding:7px 9px;margin:9px 0 0}
+ul.idx{list-style:none;padding:0;margin:0}
+ul.idx li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 13px;margin:0 0 9px;display:flex;gap:10px;align-items:flex-start}
+ul.idx .n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.78rem;margin-top:3px}
+ul.idx .ttl{font-size:.95rem;margin:0}
+ul.idx .meta2{font-size:.76rem;color:var(--muted)}
+ul.idx .sub2{font-size:.8rem;margin:4px 0 0}
+.jsec{margin:0 0 26px}.jsec h2{font-size:1rem;margin:18px 0 8px;color:var(--accent2)}
+.jsec p{margin:0 0 10px;font-size:.95rem}
+blockquote{margin:0 0 12px;padding:10px 14px;border-right:4px solid var(--accent);background:#fffdf8;border-radius:0 10px 10px 0;font-size:.93rem;line-height:2}
+.src{border:1px solid var(--line);border-radius:10px;padding:8px 11px;margin:6px 0;background:#fff;font-size:.8rem}
+.srcname{font-weight:700}.srced,.srcpg{color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:16px 0 0;color:var(--muted);font-size:.8rem}
+footer h3{font-size:.9rem;color:var(--ink);margin:14px 0 6px}footer ul{padding-inline-start:18px;margin:0 0 8px}
+[hidden]{display:none!important}
